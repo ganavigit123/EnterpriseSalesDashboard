@@ -1,0 +1,49 @@
+# ============================================================================
+# ENTERPRISE SALES DASHBOARD ECOSYSTEM GITIGNORE
+# ============================================================================
+
+# --- Python Virtual Environments ---
+venv/
+.venv/
+env/
+ENV/
+pythonenv/
+*.venv
+
+# --- Python Bytecode & Runtime Caches ---
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Environment Configurations & Secrets ---
+.env
+.env.local
+.env.*
+.secrets
+*.passwd
+*.key
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Local Dashboard Data & Caches ---
+data/*.csv
+data/*.xlsx
+data/*.parquet
+.dash-caches/
+.plotly-caches/
+
+# --- IDE & Editor Configurations ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
